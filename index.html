@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BunkMeter: can I skip class?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>BunkMeter 🎓</h1>
+    <p class="sub">Can I skip class and still sit the exam? (75% rule)</p>
+
+    <label for="attended">Classes you attended</label>
+    <input id="attended" type="number" min="0" placeholder="e.g. 30">
+
+    <label for="total">Total classes held</label>
+    <input id="total" type="number" min="0" placeholder="e.g. 40">
+
+    <button id="check">Check</button>
+
+    <section id="result" hidden>
+      <p class="big" id="percent"></p>
+      <p id="status" class="status"></p>
+      <p id="advice"></p>
+    </section>
+  </main>
+
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
